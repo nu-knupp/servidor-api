@@ -46,7 +46,7 @@ function cadastrarTarefa(req, res) {
         res.status(400).json({ erro: 'Requisição inválida.' });
     }
     const tarefa = {
-        id: uuid(),
+        id: uuid,
         nome: req.body['nome'],
         concluida: req.body['concluida']
     };
