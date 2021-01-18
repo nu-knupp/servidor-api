@@ -64,6 +64,7 @@ function atualizarTarefa(req, res) {
         if (tarefa.id === id) {
             tarefa.nome = req.body['nome'];
             tarefa.concluida = req.body['concluida'];
+            tarefaAtualizada = true;
         }
         return tarefa;
     });
@@ -102,8 +103,6 @@ function concluirTarefa(req, res) {
     }
     res.json({ msg: 'Tarefa concluída com sucesso!' })
 } 
-
-
 
 module.exports = {
     listarTarefaId,
