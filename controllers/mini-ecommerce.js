@@ -18,4 +18,5 @@ function obterCidadesPorEstado(req, res) {
 
 module.exports = {
   finalizarCompra,
+  obterCidadesPorEstado
 };
