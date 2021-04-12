@@ -41,6 +41,6 @@ app.post("/mini-ecommerce/checkout/finalizar-compra", finalizarCompra);
 
 app.get("/mini-ecommerce/estado/:siglaEstado/cidades", obterCidadesPorEstado);
 
-app.get("/upload", upload);
+app.post("/upload", upload);
 
 app.listen(port, () => console.log(`Servidor inicializado na porta ${port}`));
